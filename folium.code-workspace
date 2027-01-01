@@ -24,6 +24,12 @@
       "name": "Folium Agents Tasks",
       "path": "../tasks/folium-agents",
     },
+    {
+      "path": "../secbrain",
+    },
+    {
+      "path": "../openemrmyproj",
+    },
   ],
   "settings": {
     // Global workspace settings
@@ -42,6 +48,14 @@
       "**/.next": true,
     },
     "editor.formatOnSave": true,
+    "prettier.proseWrap": "never",
+    "[markdown]": {
+      "editor.defaultFormatter": "esbenp.prettier-vscode",
+      "editor.wordWrap": "off",
+    },
+    "[skill]": {
+      "editor.defaultFormatter": "esbenp.prettier-vscode",
+    },
   },
   "extensions": {
     "recommendations": [
